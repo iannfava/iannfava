@@ -7,7 +7,7 @@ I co-founded and worked as a Solutions Engineer at a B2B SaaS conversational AI 
  
 Today, I work on AI projects for clients (AI Agents,LLMs, RAG and document automation), focusing on the data layer: ingestion, processing and modeling in PostgreSQL and pgvector.
 
-📍 Votuporanga - São Paulo 
+📍São Paulo - Brazil
 
 ---
 
