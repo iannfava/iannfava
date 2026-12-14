@@ -27,7 +27,7 @@ Today, I work on AI projects for clients (AI Agents,LLMs, RAG and document autom
 
 ---
 
-## 📌 Projetos em destaque
+## 📌 Featured Projects
 
 **[data-warehouse-airflow-dbt](https://github.com/iannfava/data-warehouse-airflow-dbt)**
 US flight delays data warehouse: ingestion, dimensional modeling, and daily orchestration with dbt, Airflow, PostgreSQL, and Docker, with CI on GitHub Actions.
