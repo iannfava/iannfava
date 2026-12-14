@@ -30,27 +30,27 @@ Today, I work on AI projects for clients (AI Agents,LLMs, RAG and document autom
 ## 📌 Projetos em destaque
 
 **[data-warehouse-airflow-dbt](https://github.com/iannfava/data-warehouse-airflow-dbt)**
-Data Warehouse de atrasos de voos nos EUA: ingestão, modelagem dimensional e orquestração diária com dbt, Airflow, PostgreSQL e Docker, com CI no GitHub Actions.
+US flight delays data warehouse: ingestion, dimensional modeling, and daily orchestration with dbt, Airflow, PostgreSQL, and Docker, with CI on GitHub Actions.
 
 **[azure-iot-data-pipeline](https://github.com/iannfava/azure-iot-data-pipeline)**
-Pipeline de dados na Azure simulando uma fábrica inteligente, com arquitetura medallion (Data Factory, Synapse com Spark Pools/PySpark, IoT Hub, Functions) cobrindo ingestão batch e telemetria em tempo real.
+Data pipeline on Azure simulating a smart factory, with a medallion architecture (Data Factory, Synapse with Spark Pools/PySpark, IoT Hub, Functions) covering batch ingestion and real-time telemetry.
 
 **[ml-deployment-comparison](https://github.com/iannfava/ml-deployment-comparison)**
-Modelo de ML (LightGBM) implantado de 2 formas: job batch agendado no Databricks lendo/gravando no PostgreSQL, e API FastAPI + interface Streamlit em Docker no Render.
+ML model (LightGBM) deployed in 2 ways: scheduled batch job on Databricks reading/writing from PostgreSQL, and FastAPI + Streamlit interface in Docker on Render.
 
 **[powerbi-ecommerce-dashboard](https://github.com/iannfava/powerbi-ecommerce-dashboard)**
-Dashboard de Business Intelligence desenvolvido no Power BI com dados do Olist (e-commerce brasileiro). Apresenta seis visões de negócio, incluindo metas, clusterização, análise de Pareto e cohort, simulando uma entrega analítica para a diretoria.
+Business Intelligence dashboard developed in Power BI with data from Olist (a Brazilian e-commerce). It features six business views, including goals, clustering, Pareto analysis, and cohort analysis, simulating an analytical delivery for the management.
 
 **[strategic-dashboard-streamlit](https://github.com/iannfava/strategic-dashboard-streamlit)**
-Dashboard interativo em Python e Streamlit com KPIs de um marketplace de delivery (pedidos, entregadores e restaurantes), com dados tratados e visualizações para apoio à decisão.
+Interactive dashboard in Python and Streamlit with KPIs of a delivery marketplace (orders, delivery people, and restaurants), with processed data and visualizations to support decision-making.
 
 </details>
 
 ---
 
-## 📫 Contato
+## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/iannfava) - iannfava@gmail.com - [Portfólio](https://iannfava.github.io/)
+[LinkedIn](https://www.linkedin.com/in/iannfava) - iannfava@gmail.com - [Portfolio](https://iannfava.github.io/)
 
 </details>
 
