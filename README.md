@@ -1,11 +1,11 @@
-# Olá, eu sou o Ian 
+# Hi, I'm Ian 
 
 
-Sou Engenheiro de Produção com foco em Analytics Engineering, conectando engenharia de dados, análise e necessidades de negócio.
-
-Minha trajetória combina experiência comercial, empreendedorismo e mercado financeiro. Mais recentemente, atuei como cofundador e Head de Vendas em uma SaaS de IA, fazendo a ponte entre necessidades de negócio e soluções técnicas.
-
-Hoje, aplico essa combinação de raciocínio analítico, visão de negócio e competências técnicas para construir soluções de dados que apoiam decisões.
+Data Engineer with a background in Industrial Engineering, bringing together business, technology and financial markets. I focus on building data and AI solutions that solve real problems.
+ 
+I co-founded and worked as a Solutions Engineer at a B2B SaaS conversational AI platform that reached more than 500 users. I designed solution architectures with clients, from requirements gathering to deployment, wrote 50+ technical and commercial proposals, and evaluated the quality of AI outputs in production.
+ 
+Today, I work on AI projects for clients (AI Agents,LLMs, RAG and document automation), focusing on the data layer: ingestion, processing and modeling in PostgreSQL and pgvector.
 
 📍 Votuporanga - São Paulo 
 
