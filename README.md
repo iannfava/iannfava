@@ -1,13 +1,14 @@
-# Hi, I'm Ian 
+# Hi, I'm Ian
 
+🇺🇸 English · 🇧🇷 [Português](./README.pt-BR.md)
 
 Data Engineer with a background in Industrial Engineering, bringing together business, technology and financial markets. I focus on building data and AI solutions that solve real problems.
- 
-I co-founded and worked as a Solutions Engineer at a B2B SaaS conversational AI platform that reached more than 500 users. I designed solution architectures with clients, from requirements gathering to deployment, wrote 50+ technical and commercial proposals, and evaluated the quality of AI outputs in production.
- 
-Today, I work on AI projects for clients (AI Agents,LLMs, RAG and document automation), focusing on the data layer: ingestion, processing and modeling in PostgreSQL and pgvector.
 
-📍São Paulo - Brazil
+I co-founded and worked as a Solutions Engineer at a B2B SaaS conversational AI platform that reached more than 500 users. I designed solution architectures with clients, from requirements gathering to deployment, wrote 50+ technical and commercial proposals, and evaluated the quality of AI outputs in production.
+
+Today, I work on AI projects for clients (AI agents, LLMs, RAG and document automation), focusing on the data layer: ingestion, processing and modeling in PostgreSQL and pgvector.
+
+📍 São Paulo, Brazil
 
 ---
 
@@ -30,28 +31,22 @@ Today, I work on AI projects for clients (AI Agents,LLMs, RAG and document autom
 ## 📌 Featured Projects
 
 **[data-warehouse-airflow-dbt](https://github.com/iannfava/data-warehouse-airflow-dbt)**
-US flight delays data warehouse: ingestion, dimensional modeling, and daily orchestration with dbt, Airflow, PostgreSQL, and Docker, with CI on GitHub Actions.
+US flight delays data warehouse: ingestion, dimensional modeling and daily orchestration with dbt, Airflow, PostgreSQL and Docker, with CI on GitHub Actions.
 
 **[azure-iot-data-pipeline](https://github.com/iannfava/azure-iot-data-pipeline)**
 Data pipeline on Azure simulating a smart factory, with a medallion architecture (Data Factory, Synapse with Spark Pools/PySpark, IoT Hub, Functions) covering batch ingestion and real-time telemetry.
 
 **[ml-deployment-comparison](https://github.com/iannfava/ml-deployment-comparison)**
-ML model (LightGBM) deployed in 2 ways: scheduled batch job on Databricks reading/writing from PostgreSQL, and FastAPI + Streamlit interface in Docker on Render.
+ML model (LightGBM) deployed in 2 ways: a scheduled batch job on Databricks reading from and writing to PostgreSQL, and a FastAPI + Streamlit interface in Docker on Render.
 
 **[powerbi-ecommerce-dashboard](https://github.com/iannfava/powerbi-ecommerce-dashboard)**
-Business Intelligence dashboard developed in Power BI with data from Olist (a Brazilian e-commerce). It features six business views, including goals, clustering, Pareto analysis, and cohort analysis, simulating an analytical delivery for the management.
+Power BI dashboard on the Olist e-commerce dataset, with six business views (targets, clustering, Pareto and cohort analysis), plus an independent review that fixed data errors.
 
 **[strategic-dashboard-streamlit](https://github.com/iannfava/strategic-dashboard-streamlit)**
-Interactive dashboard in Python and Streamlit with KPIs of a delivery marketplace (orders, delivery people, and restaurants), with processed data and visualizations to support decision-making.
-
-</details>
+Interactive dashboard in Python and Streamlit with KPIs of a delivery marketplace (orders, couriers and restaurants), with processed data and visualizations to support decision-making.
 
 ---
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/iannfava) - iannfava@gmail.com - [Portfolio](https://iannfava.github.io/)
-
-</details>
-
-
+[LinkedIn](https://www.linkedin.com/in/iannfava) · iannfava@gmail.com · [Portfolio](https://iannfava.github.io/)
